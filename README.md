@@ -113,7 +113,7 @@ This section describes various turnkey demos for modular as well as end-to-end a
 
 <img align="left" style="padding-left: 10px; padding-right: 10px; padding-bottom: 10px" width="100px" src="media/Expo-Logo.png">
 
-**MATLAB EXPO Online:** Invited talk of project *"Digital Engineering Framework for Off-Road Autonomous Vehicles"* at [MATLAB EXPO Online 2026](https://www.mathworks.com/videos/digital-engineering-framework-for-off-road-autonomous-vehicles-1795786287762.html) | Featured in [MATLAB EXPO 2026 Highlights](https://www.mathworks.com/videos/matlab-expo-2026-highlights-1793888788844.html) (0:21-0:22 sec) with a "that's impressive" remark!
+**MATLAB EXPO Online:** Invited talk of project *"Digital Engineering Framework for Off-Road Autonomous Vehicles"* at [MATLAB EXPO Online 2026](https://www.mathworks.com/videos/digital-engineering-framework-for-off-road-autonomous-vehicles-1795786287762.html) | Featured in [MATLAB EXPO 2026 Highlights](https://www.mathworks.com/videos/matlab-expo-2026-highlights-1793888788844.html) (0:21-0:22 sec) with a ***"that's impressive"*** remark!
 
 *Tanmay Samak and Chinmay Samak*
 <img/>
